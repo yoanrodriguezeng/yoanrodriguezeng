@@ -34,7 +34,7 @@ I specialize in bridging the gap between development teams, customers, and vendo
 ## Let's Connect!
 I'm always open to interesting opportunities, collaborations, or just a good tech chat. Feel free to reach out! 
 
-📧 [Email](mailto:yorodriguez19@yahoo.com) | 💼 [Linkedin](https://www.linkedin.com/in/yoan-rodriguez-1892a96a) | 🐙 [GitHub](https://github.com/djken09)
+📧 [Email](mailto:yoan.rodriguez.eng@gmail.com) | 💼 [Linkedin](https://www.linkedin.com/in/yoan-rodriguez-1892a96a) | 🐙 [GitHub](https://github.com/yoanrodriguezeng)
 
 ---
 
